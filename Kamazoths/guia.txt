@@ -1,0 +1,15 @@
+====================================================
+GUÍA DE KAMAZOTHS
+
+POR FAVOR CREE UNA BASE DE DATOS EN XAMP LLAMADA:
+"camazotz"
+
+Después inserta las tablas adjuntos tipo sql dentro de esa base de datos.
+
+Para entrar como admin debe escribir el correo: admin@gmail.com
+La contraseña es: 5231
+
+Como un guardia génerico: guardia@gmail.com
+La contraseña es: 1234
+
+=================================================
